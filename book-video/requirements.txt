@@ -1,0 +1,6 @@
+anthropic>=0.97
+edge-tts>=7.2
+manim>=0.20
+pillow>=10
+# numpy 随 manim 一并安装
+# 另需系统级 ffmpeg（macOS: brew install ffmpeg）及 manim 的渲染依赖（cairo / pango）

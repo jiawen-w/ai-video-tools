@@ -1,0 +1,8 @@
+# 视频下载（YouTube / 哔哩哔哩）
+yt-dlp>=2026.6.9
+# B 站风控需要浏览器 TLS 指纹（impersonate），必须 <0.15
+curl_cffi==0.14.0
+# 语音转写
+faster-whisper>=1.0.0
+# AI 接口（OpenAI 兼容，默认走火山引擎 ark）
+anthropic>=0.40.0

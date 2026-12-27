@@ -1,0 +1,25 @@
+# 输出 / 缓存
+yt_quiz/
+output/
+*.mp4
+*.m4a
+*.mp3
+*.srt
+*.png
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# 凭据 / cookie（绝不提交）
+.env
+cookies*.txt
+*cookie*.txt
+config_local.py
+
+# 系统
+.DS_Store
